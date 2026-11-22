@@ -1,0 +1,4 @@
+[mcp_servers.shadcn]
+command = "cmd.exe"
+args = ["/d", "/c", "npx", "--yes", "shadcn@latest", "mcp"]
+startup_timeout_sec = 60

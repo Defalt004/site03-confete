@@ -1,0 +1,13 @@
+node_modules/
+.next/
+dist/
+out/
+.taste-skill/
+.env
+.env.*
+*.map
+*.pem
+*.key
+*.p12
+*.pfx
+*.log

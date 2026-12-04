@@ -36,6 +36,27 @@ npm run build      # exporta o site estático em dist/
 npm start          # serve em http://127.0.0.1:4178/
 ```
 
+## Como abrir
+
+No Windows, dê dois cliques em **`Abrir Confete.cmd`**. Ele confere o Node.js, instala as dependências e compila o site se for preciso, sobe um servidor local e abre o navegador em `http://127.0.0.1:4178/`. Porta diferente: defina `CONFETE_PORT` antes de abrir.
+
+## Como encerrar
+
+Feche a janela do `Abrir Confete.cmd` (ou aperte `Ctrl+C` no terminal).
+
+## Testes
+
+```bash
+npm test             # lógica pura (node:test): valida src/content.js
+npm run test:smoke   # fumaça no navegador (Python + Playwright), exige npm run build
+```
+
+O teste de fumaça abre o site em 1440x900, em 390x844 com toque e com movimento reduzido. Confere status 200, título, um único H1, ausência de erros no console, e preenche o orçamento com dados fictícios, conferindo que eles não aparecem na URL nem em nenhuma requisição de rede e que o botão do WhatsApp aponta para `https://wa.me/`. Precisa de `pip install playwright` e `playwright install chromium`. Usa `SMOKE_URL` ou o servidor da porta 4178 se já estiver no ar; senão sobe `scripts/serve.mjs` sozinho.
+
+## CI
+
+`.github/workflows/ci.yml` roda em push na `main` e em pull requests, com permissão só de leitura: `npm ci`, `npm test` e `npm run build` em Node 22. Sem segredos e sem deploy. O teste de fumaça roda apenas localmente.
+
 ## Estrutura
 
 ```

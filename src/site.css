@@ -130,7 +130,7 @@ img { display: block; max-width: 100%; }
 
 .category-band { background: #5d25c7; color: #fff; overflow: hidden; }
 .category-track, .category-set { display: flex; align-items: center; width: max-content; }
-.category-track { animation: marquee 34s linear infinite; will-change: transform; }
+.category-track { background: #5d25c7; animation: marquee 34s linear infinite; will-change: transform; }
 .category-set { gap: clamp(24px, 4vw, 62px); min-height: 61px; padding-inline: clamp(24px, 4vw, 62px) 0; }
 .category-set span { white-space: nowrap; font: 760 clamp(1.05rem, 2.45vw, 2.1rem)/1 var(--title); letter-spacing: -.04em; }
 .category-set svg { color: var(--yellow); flex: 0 0 auto; }

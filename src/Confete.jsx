@@ -61,7 +61,7 @@ function Icon({ name, size = 19 }) {
 }
 
 function Brand() {
-  return <a className="brand" href="#inicio" aria-label="Confete, início"><Icon name="spark" size={31} /><span>confete<span className="brand-dot">.</span><small>festas & buffet</small></span></a>;
+  return <a className="brand" href="#inicio"><Icon name="spark" size={31} /><span>confete<span className="brand-dot">.</span><small>festas & buffet</small></span></a>;
 }
 
 function GlassButton({ children, className = '', ...props }) {
@@ -188,7 +188,7 @@ function Hero({ onQuote }) {
           </div>
         </div>
       </div>
-      <div className="category-band" aria-label="Aniversários, brunches e eventos corporativos">
+      <div className="category-band" role="group" aria-label="Aniversários, brunches e eventos corporativos">
         <div className="category-track" aria-hidden="true">
           {[0, 1, 2, 3].map(key => <div className="category-set" key={key}>
             <span>Aniversários</span><Icon name="spark" size={22} /><span>Brunches</span><Icon name="spark" size={22} /><span>Eventos corporativos</span><Icon name="spark" size={22} /><span>Buffet sob medida</span><Icon name="spark" size={22} />

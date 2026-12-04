@@ -11,3 +11,8 @@ out/
 *.p12
 *.pfx
 *.log
+
+# segurança: nunca versionar segredos, mapas de código nem artefatos internos
+!.env.example
+.superpowers/
+.vercel/
